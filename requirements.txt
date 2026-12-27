@@ -1,0 +1,12 @@
+Pyrogram==2.0.106
+TgCrypto
+psutil
+requests
+hachoir
+pytz
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+yt-dlp
+ffmpeg-python
