@@ -75,9 +75,9 @@ def _parse_int(name: str, raw: str) -> int:
         return 0
 
 # Keep Telegram credentials in Replit Secrets, not in the source file.
-API_ID="29481626"
-API_HASH="4892185769903521077c4cea97808b8c"
-BOT_TOKEN="8649139595:AAHTWq7EzisY2GKY7OllSKE0uS3CmfbIsKc"
+API_ID        = "29481626"
+API_HASH      = "4892185769903521077c4cea97808b8c"
+BOT_TOKEN     = "8903930756:AAFWnX_NY78QluCvnf9zAA0Ha149WiBO6gA"
 if not API_ID or not API_HASH or not BOT_TOKEN:
     raise RuntimeError("Missing required Replit Secrets: API_ID, API_HASH, BOT_TOKEN")
 AUTH_USERS    = _parse_id_list("AUTH_USERS", _environ.get("AUTH_USERS", ""))
