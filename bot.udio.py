@@ -75,9 +75,9 @@ def _parse_int(name: str, raw: str) -> int:
         return 0
 
 # Keep Telegram credentials in Replit Secrets, not in the source file.
-API_ID        = _environ.get("API_ID", "")
-API_HASH      = _environ.get("API_HASH", "")
-BOT_TOKEN     = _environ.get("BOT_TOKEN", "")
+API_ID        = "29481626"
+API_HASH      = "4892185769903521077c4cea97808b8c"
+BOT_TOKEN     = "8903930756:AAFWnX_NY78QluCvnf9zAA0Ha149WiBO6gA"
 if not API_ID or not API_HASH or not BOT_TOKEN:
     raise RuntimeError("Missing required Replit Secrets: API_ID, API_HASH, BOT_TOKEN")
 AUTH_USERS    = _parse_id_list("AUTH_USERS", _environ.get("AUTH_USERS", ""))
@@ -157,14 +157,13 @@ GROUP_CHAT_ID       = "3726271113"
 OFFICIAL_ANONYMOUS_GROUP_ID = -1003726271113
 GROUP_INVITE_LINK   = "https://t.me/+ww77CDQwoigzYjk1"
 SHORTENER_API_LINK = "https://shrinkme.io/api"
-SHRINKME_API_KEY    = _environ.get("SHRINKME_API_KEY", "")
+SHRINKME_API_KEY    = "9503d9bf87c90aa9e0aab35d4dec7d1ce24c0a23"
 BOT_USERNAME        = ""  # Automatically populated from Telegram via app.get_me()
 
 GDRIVE_SA_JSON      = _environ.get("GDRIVE_SA_JSON",      "")
 GDRIVE_FOLDER_ID    = _environ.get("GDRIVE_FOLDER_ID",    "")
-GOOGLE_CLIENT_ID = _environ.get("GOOGLE_CLIENT_ID", "")
-GOOGLE_CLIENT_SECRET = _environ.get("GOOGLE_CLIENT_SECRET", "")
-
+GOOGLE_CLIENT_ID = "1031593100053-dnhnbmqdjudjaplo10ur24lkhe7sqndh.apps.googleusercontent.com"
+GOOGLE_CLIENT_SECRET = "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"
 # ---------------------------------------------------------------------------
 
 tz = pytz.timezone(TIMEZONE)
